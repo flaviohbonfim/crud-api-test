@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "user-crud-api"
+version = "0.1.0"
+description = "Async FastAPI CRUD API for Users"
+authors = ["Kilo <kilo@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.110.0"
+uvicorn = {extras = ["standard"], version = "^0.27.0"}
+sqlalchemy = {extras = ["asyncio"], version = "^2.0.0"}
+aiosqlite = "^0.19.0"
+pydantic = {extras = ["email"], version = "^2.6.0"}
+pydantic-settings = "^2.2.0"
+greenlet = "^3.5.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.core_installer"
